@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" thread-count="5"  parallel="tests">
+
+  <test name="HomePageTest">
+    <classes>
+      <class name="testScripts.homePageTest"/>
+    </classes>
+  </test> 
+
+
+ <test name="AlertsTest">
+    <classes>
+      <class name="testScripts.AlertsTest"/>
+    </classes>
+  </test>
+  
+</suite> <!-- Suite -->
+  
+  
+  
+ <!--      
+	In this case 2 <test> blocks run parallely in 2 different browser instances. First class in 1st browser 2nd class in 2nd browser.
+	Interview : Because parallel='tests' runs each <test> block in its own thread, the two <test> blocks execute in parallel in two separate browser instances — one class in each browser.
+	 
+	 Note : parallel-"tests"at <test> block level will never work. It only works at suite level.
+ 
+ Q1. What happens if I right parallel="tests" at test level instead of suite level?
+ 
+👉 Both <test> blocks run sequentially
+👉 Only one browser opens at a time
+👉 Because TestNG ignores the parallel mode here
+ 
+ -->

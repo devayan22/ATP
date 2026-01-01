@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  
+  
+  <test thread-count="5" parallel="classes" name="Parallel Run">
+    <classes>
+      <class name="testScripts.AlertsTest"/>
+      <class name="testScripts.homePageTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite>
+
+
+<!-- 
+2 browsers open up & run the classes parallely. Since parallel="classes" & 2 classes are present.
+	
+Q1.What happens if 	parallel="classes" set at suite level instead of test level?
+
+✅ Answer: The behavior is EXACTLY the same — parallel execution of classes — but applied across ALL <test> blocks in the suite.
+
+Meaning:
+
+✔ Every <test> block in the suite
+✔ Every class inside each <test>
+👉 Will run in parallel based on classes
+
+
+✅ 1. parallel="classes" → Allowed at BOTH levels
+✔ Allowed at <suite> level
+✔ Allowed at <test> level
+
+Because TestNG allows class-level parallelism to be controlled either globally (suite) or locally (test block).
+	
+
+
+Now, inside this <test>, you have two classes:
+
+homePageTest
+AlertsTest
+
+👉 TestNG will run each class in a separate thread, so yes, 2 Chrome browsers will open.
+
+Execution:
+🌐 Browser 1 (Thread 1)
+
+Runs: testScripts.homePageTest
+
+🌐 Browser 2 (Thread 2)
+
+Runs: testScripts.AlertsTest
+
+❗Both run at the same time
+❗Two browsers open simultaneously
+❗Each class gets its own driver instance (if your framework creates webdriver in @BeforeMethod/@BeforeClass)
+
+So YES — your understanding is 100% correct.
+The second test will run both classes in parallel → 2 browsers. -->
+

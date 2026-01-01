@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Suite" thread-count="5"  parallel ="tests">
+  
+  <test name="Sequential Run">
+    <classes>
+      <class name="testScripts.AlertsTest"/>
+      <class name="testScripts.homePageTest"/>
+    </classes>
+  </test> <!-- Test -->
+
+
+</suite> <!-- Suite -->
+
+<!--    
+  Here test runs one after another since parallel ="tests" is set at suite level but we have only 1 test block so sequential run
+   Interview -> Because parallel="tests" is set at the suite level but there is only one <test> block, the classes run sequentially.
+   
+   Note : parallel-"tests"at <test> block level will never work. It only works at suite level.
+   
+   
+Q1. What happens if I right parallel="tests" at test level instead of suite level?
+
+TestNG ignores parallel="tests" at the <test> level
+There is still only one <test> block
+The two classes still run sequentially
+Only one browser opens
+   
+-->

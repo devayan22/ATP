@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Run(failed)" verbose="0">
+    <classes>
+      <class name="testScripts.AlertsTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="testAlerts"/>
+        </methods>
+      </class> <!-- testScripts.AlertsTest -->
+      <class name="testScripts.homePageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="Testhomepage"/>
+        </methods>
+      </class> <!-- testScripts.homePageTest -->
+    </classes>
+  </test> <!-- Run(failed) -->
+  <test thread-count="5" name="HomePageTest(failed)" verbose="0">
+    <classes>
+      <class name="testScripts.homePageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="Testhomepage"/>
+        </methods>
+      </class> <!-- testScripts.homePageTest -->
+    </classes>
+  </test> <!-- HomePageTest(failed) -->
+  <test thread-count="5" name="AlertsTest(failed)" verbose="0">
+    <classes>
+      <class name="testScripts.AlertsTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="testAlerts"/>
+        </methods>
+      </class> <!-- testScripts.AlertsTest -->
+    </classes>
+  </test> <!-- AlertsTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->

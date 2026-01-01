@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-30T21:59:55 IST" name="Suite" finished-at="2025-12-30T22:00:14 IST" duration-ms="19504">
+    <groups>
+      <group name="Sanity">
+        <method signature="homePageTest.Testhomepage()[pri:0, instance:testScripts.homePageTest@1573f9fc]" name="Testhomepage" class="testScripts.homePageTest"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="AlertsTest.testAlerts()[pri:0, instance:testScripts.AlertsTest@6150c3ec]" name="testAlerts" class="testScripts.AlertsTest"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2025-12-30T21:59:55 IST" name="Test" finished-at="2025-12-30T22:00:14 IST" duration-ms="19504">
+      <class name="testScripts.AlertsTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testScripts.AlertsTest@6150c3ec]" started-at="2025-12-30T22:00:08 IST" name="setup" finished-at="2025-12-30T22:00:14 IST" duration-ms="5643" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testAlerts()[pri:0, instance:testScripts.AlertsTest@6150c3ec]" started-at="2025-12-30T22:00:14 IST" name="testAlerts" finished-at="2025-12-30T22:00:14 IST" duration-ms="116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAlerts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testScripts.AlertsTest@6150c3ec]" started-at="2025-12-30T22:00:14 IST" name="tearDown" finished-at="2025-12-30T22:00:14 IST" duration-ms="161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testScripts.AlertsTest -->
+      <class name="testScripts.homePageTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testScripts.homePageTest@1573f9fc]" started-at="2025-12-30T21:59:55 IST" name="setup" finished-at="2025-12-30T22:00:08 IST" duration-ms="13147" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Testhomepage()[pri:0, instance:testScripts.homePageTest@1573f9fc]" started-at="2025-12-30T22:00:08 IST" name="Testhomepage" finished-at="2025-12-30T22:00:08 IST" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Testhomepage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testScripts.homePageTest@1573f9fc]" started-at="2025-12-30T22:00:08 IST" name="tearDown" finished-at="2025-12-30T22:00:08 IST" duration-ms="184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testScripts.homePageTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
